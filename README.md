@@ -52,9 +52,9 @@ Prerequisites
 
 1. Clone the Repository
 
-Replace "YOUR_USERNAME" with your GitHub username.
+Replace barahalikarankita-star with your GitHub username.
 
-git clone https://github.com/YOUR_USERNAME/document-intelligence-ai.git
+git clone https://github.com/barahalikarankita-star/document-intelligence-ai.git
 cd document-intelligence-ai
 
 2. Install Dependencies
